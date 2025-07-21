@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline Icon Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <!-- Card Title Component -->
+    <div class="card-title">
+      <span class="preview-text">Preview</span>
+    </div>
+    
+    <!-- Quantity Section -->
+    <div class="quantity-section">
+      <label class="quantity-label">Quantity</label>
+      <div class="quantity-selector">
+        <button class="quantity-btn minus" onclick="decreaseQuantity()">−</button>
+        <input type="number" class="quantity-input" value="1" min="1" id="quantity">
+        <button class="quantity-btn plus" onclick="increaseQuantity()">+</button>
+      </div>
+    </div>
+
+    <!-- Countdown Banner -->
+    <div class="countdown-banner">
+      <div class="banner-text">Limited time offer, hurry up!</div>
+      <div class="countdown-timer">
+        <div class="time-segment">
+          <span class="time-value" id="days">00</span>
+          <span class="time-label">Days</span>
+        </div>
+        <div class="time-separator">:</div>
+        <div class="time-segment">
+          <span class="time-value" id="hours">02</span>
+          <span class="time-label">Hrs</span>
+        </div>
+        <div class="time-separator">:</div>
+        <div class="time-segment">
+          <span class="time-value" id="minutes">03</span>
+          <span class="time-label">Mins</span>
+        </div>
+        <div class="time-separator">:</div>
+        <div class="time-segment">
+          <span class="time-value" id="seconds">04</span>
+          <span class="time-label">Secs</span>
+        </div>
+      </div>
+      <div class="banner-footer">© SALE+ by WizzCommerce</div>
+    </div>
+
+    <!-- Add to Cart Button -->
+    <button class="add-to-cart-btn">Add to cart</button>
+  </div>
+
+  <script>
+    // Quantity controls
+    function increaseQuantity() {
+      const input = document.getElementById('quantity');
+      input.value = parseInt(input.value) + 1;
+    }
+
+    function decreaseQuantity() {
+      const input = document.getElementById('quantity');
+      if (parseInt(input.value) > 1) {
+        input.value = parseInt(input.value) - 1;
+      }
+    }
+
+    // Countdown timer functionality
+    function updateCountdown() {
+      // Set target time (2 hours, 3 minutes, 4 seconds from now)
+      const now = new Date().getTime();
+      const targetTime = now + (2 * 60 * 60 * 1000) + (3 * 60 * 1000) + (4 * 1000);
+      
+      function update() {
+        const now = new Date().getTime();
+        const distance = targetTime - now;
+        
+        if (distance < 0) {
+          // Timer expired
+          document.getElementById('days').textContent = '00';
+          document.getElementById('hours').textContent = '00';
+          document.getElementById('minutes').textContent = '00';
+          document.getElementById('seconds').textContent = '00';
+          return;
+        }
+        
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+        
+        document.getElementById('days').textContent = days.toString().padStart(2, '0');
+        document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+        document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+        document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+      }
+      
+      update();
+      setInterval(update, 1000);
+    }
+
+    // Initialize countdown when page loads
+    document.addEventListener('DOMContentLoaded', updateCountdown);
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,270 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 564px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 34px 62px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Title Component */
+.card-title {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.preview-text {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 650;
+    font-size: 13px;
+    line-height: 1.5384615384615385em;
+    color: #303030;
+    text-align: left;
+}
+
+/* Quantity Section */
+.quantity-section {
+    margin-bottom: 24px;
+}
+
+.quantity-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    color: #BDBDBD;
+    margin-bottom: 8px;
+    line-height: 1.43;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    background-color: #F5F5F5;
+    border-radius: 8px;
+    width: fit-content;
+    overflow: hidden;
+}
+
+.quantity-btn {
+    width: 44px;
+    height: 44px;
+    border: none;
+    background-color: #F5F5F5;
+    color: #757575;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease;
+}
+
+.quantity-btn:hover {
+    background-color: #EEEEEE;
+}
+
+.quantity-btn:active {
+    background-color: #E0E0E0;
+}
+
+.quantity-input {
+    width: 60px;
+    height: 44px;
+    border: none;
+    background-color: #F5F5F5;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    color: #303030;
+    outline: none;
+}
+
+.quantity-input::-webkit-outer-spin-button,
+.quantity-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.quantity-input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Countdown Banner */
+.countdown-banner {
+    background: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    text-align: center;
+    color: white;
+}
+
+.banner-text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    line-height: 1.33;
+}
+
+.countdown-timer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.time-segment {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF6B6B;
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+.time-label {
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1;
+}
+
+.time-separator {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF6B6B;
+    line-height: 1;
+    margin: 0 4px;
+}
+
+.banner-footer {
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.33;
+}
+
+/* Add to Cart Button */
+.add-to-cart-btn {
+    width: 100%;
+    height: 48px;
+    background-color: #E0E0E0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #9E9E9E;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    line-height: 1;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #D5D5D5;
+}
+
+.add-to-cart-btn:active {
+    background-color: #BDBDBD;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+    .container {
+        padding: 20px;
+        margin: 0 10px;
+    }
+    
+    .card-title {
+        padding: 12px;
+    }
+    
+    .countdown-banner {
+        padding: 20px;
+    }
+    
+    .banner-text {
+        font-size: 16px;
+    }
+    
+    .time-value {
+        font-size: 28px;
+    }
+    
+    .time-separator {
+        font-size: 28px;
+    }
+    
+    .countdown-timer {
+        gap: 6px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .card-title {
+        padding: 8px;
+    }
+    
+    .preview-text {
+        font-size: 12px;
+    }
+    
+    .countdown-banner {
+        padding: 16px;
+    }
+    
+    .banner-text {
+        font-size: 14px;
+    }
+    
+    .time-value {
+        font-size: 24px;
+    }
+    
+    .time-separator {
+        font-size: 24px;
+    }
+    
+    .time-label {
+        font-size: 10px;
+    }
+    
+    .banner-footer {
+        font-size: 10px;
+    }
+    
+    .add-to-cart-btn {
+        height: 44px;
+        font-size: 14px;
+    }
+} 
