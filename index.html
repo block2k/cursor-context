@@ -4,109 +4,714 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inline Icon Tracker</title>
+  <meta name="description" content="Hope Nigeria Foundation - Empowering communities across Nigeria through education, healthcare, and sustainable development programs.">
+  <title>Hope Nigeria Foundation | Empowering Communities</title>
   <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-  <div class="container">
-    <!-- Card Title Component -->
-    <div class="card-title">
-      <span class="preview-text">Preview</span>
-    </div>
-    
-    <!-- Quantity Section -->
-    <div class="quantity-section">
-      <label class="quantity-label">Quantity</label>
-      <div class="quantity-selector">
-        <button class="quantity-btn minus" onclick="decreaseQuantity()">−</button>
-        <input type="number" class="quantity-input" value="1" min="1" id="quantity">
-        <button class="quantity-btn plus" onclick="increaseQuantity()">+</button>
+  <!-- Navigation Header -->
+  <header class="header" id="header">
+    <nav class="navbar container">
+      <a href="#" class="logo">
+        <span class="logo-icon">🌍</span>
+        <span class="logo-text">Hope<span class="logo-highlight">Nigeria</span></span>
+      </a>
+      
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#impact" class="nav-link">Our Impact</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <a href="#donate" class="btn btn-primary">Donate Now</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="hero-badge">🇳🇬 Serving Nigeria Since 2010</span>
+      <h1 class="hero-title">Empowering Communities,<br><span class="highlight">Transforming Lives</span></h1>
+      <p class="hero-description">Join us in our mission to create sustainable change across Nigeria through education, healthcare, and community development programs that touch millions of lives.</p>
+      <div class="hero-buttons">
+        <a href="#donate" class="btn btn-primary btn-large">
+          <i class="fas fa-heart"></i> Make a Donation
+        </a>
+        <a href="#about" class="btn btn-secondary btn-large">
+          <i class="fas fa-play-circle"></i> Learn More
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number" data-count="50000">0</span>
+          <span class="stat-label">Lives Impacted</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-count="36">0</span>
+          <span class="stat-label">States Covered</span>
+        </div>
+        <div class="hero-stat">
+          <span class="stat-number" data-count="200">0</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
       </div>
     </div>
+    <div class="hero-scroll">
+      <a href="#about"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
 
-    <!-- Countdown Banner -->
-    <div class="countdown-banner">
-      <div class="banner-text">Limited time offer, hurry up!</div>
-      <div class="countdown-timer">
-        <div class="time-segment">
-          <span class="time-value" id="days">00</span>
-          <span class="time-label">Days</span>
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <div class="image-wrapper">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&h=700&fit=crop" alt="Children in Nigerian community">
+            <div class="image-badge">
+              <span class="badge-number">14+</span>
+              <span class="badge-text">Years of Service</span>
+            </div>
+          </div>
         </div>
-        <div class="time-separator">:</div>
-        <div class="time-segment">
-          <span class="time-value" id="hours">02</span>
-          <span class="time-label">Hrs</span>
-        </div>
-        <div class="time-separator">:</div>
-        <div class="time-segment">
-          <span class="time-value" id="minutes">03</span>
-          <span class="time-label">Mins</span>
-        </div>
-        <div class="time-separator">:</div>
-        <div class="time-segment">
-          <span class="time-value" id="seconds">04</span>
-          <span class="time-label">Secs</span>
+        <div class="about-content">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Building a Brighter Future for Nigeria</h2>
+          <p class="about-text">Hope Nigeria Foundation is a registered non-profit organization dedicated to creating lasting positive change in communities across Nigeria. Founded in 2010, we have grown from a small volunteer group to a nationwide movement.</p>
+          <p class="about-text">Our approach combines immediate humanitarian assistance with long-term development programs, ensuring sustainable impact in education, healthcare, economic empowerment, and environmental conservation.</p>
+          
+          <div class="about-features">
+            <div class="feature">
+              <div class="feature-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="feature-content">
+                <h4>Education First</h4>
+                <p>Providing quality education and scholarships to underprivileged children</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">
+                <i class="fas fa-hand-holding-heart"></i>
+              </div>
+              <div class="feature-content">
+                <h4>Community Driven</h4>
+                <p>Working hand-in-hand with local communities for sustainable change</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-mission">
+            <div class="mission-item">
+              <h5><i class="fas fa-bullseye"></i> Our Mission</h5>
+              <p>To empower Nigerian communities through sustainable development programs that address education, healthcare, and economic opportunities.</p>
+            </div>
+            <div class="mission-item">
+              <h5><i class="fas fa-eye"></i> Our Vision</h5>
+              <p>A Nigeria where every citizen has access to quality education, healthcare, and opportunities to thrive.</p>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="banner-footer">© SALE+ by WizzCommerce</div>
     </div>
+  </section>
 
-    <!-- Add to Cart Button -->
-    <button class="add-to-cart-btn">Add to cart</button>
-  </div>
+  <!-- Programs Section -->
+  <section class="programs section" id="programs">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our Programs & Initiatives</h2>
+        <p class="section-description">We implement comprehensive programs that address the most pressing needs of Nigerian communities, creating pathways to sustainable development.</p>
+      </div>
 
-  <script>
-    // Quantity controls
-    function increaseQuantity() {
-      const input = document.getElementById('quantity');
-      input.value = parseInt(input.value) + 1;
-    }
+      <div class="programs-grid">
+        <div class="program-card">
+          <div class="program-icon">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <h3>Education & Scholarships</h3>
+          <p>Providing scholarships, building schools, and training teachers in underserved communities across Nigeria.</p>
+          <ul class="program-list">
+            <li><i class="fas fa-check"></i> Free primary education</li>
+            <li><i class="fas fa-check"></i> University scholarships</li>
+            <li><i class="fas fa-check"></i> Teacher training programs</li>
+          </ul>
+          <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
 
-    function decreaseQuantity() {
-      const input = document.getElementById('quantity');
-      if (parseInt(input.value) > 1) {
-        input.value = parseInt(input.value) - 1;
-      }
-    }
+        <div class="program-card featured">
+          <div class="program-badge">Most Impactful</div>
+          <div class="program-icon">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>Healthcare Access</h3>
+          <p>Bringing essential healthcare services to rural communities through mobile clinics and health education.</p>
+          <ul class="program-list">
+            <li><i class="fas fa-check"></i> Mobile health clinics</li>
+            <li><i class="fas fa-check"></i> Maternal healthcare</li>
+            <li><i class="fas fa-check"></i> Disease prevention</li>
+          </ul>
+          <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
 
-    // Countdown timer functionality
-    function updateCountdown() {
-      // Set target time (2 hours, 3 minutes, 4 seconds from now)
-      const now = new Date().getTime();
-      const targetTime = now + (2 * 60 * 60 * 1000) + (3 * 60 * 1000) + (4 * 1000);
-      
-      function update() {
-        const now = new Date().getTime();
-        const distance = targetTime - now;
-        
-        if (distance < 0) {
-          // Timer expired
-          document.getElementById('days').textContent = '00';
-          document.getElementById('hours').textContent = '00';
-          document.getElementById('minutes').textContent = '00';
-          document.getElementById('seconds').textContent = '00';
-          return;
-        }
-        
-        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-        
-        document.getElementById('days').textContent = days.toString().padStart(2, '0');
-        document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
-        document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
-        document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
-      }
-      
-      update();
-      setInterval(update, 1000);
-    }
+        <div class="program-card">
+          <div class="program-icon">
+            <i class="fas fa-seedling"></i>
+          </div>
+          <h3>Economic Empowerment</h3>
+          <p>Supporting entrepreneurs and farmers with training, microloans, and market access to build sustainable livelihoods.</p>
+          <ul class="program-list">
+            <li><i class="fas fa-check"></i> Vocational training</li>
+            <li><i class="fas fa-check"></i> Microfinance support</li>
+            <li><i class="fas fa-check"></i> Agricultural programs</li>
+          </ul>
+          <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
 
-    // Initialize countdown when page loads
-    document.addEventListener('DOMContentLoaded', updateCountdown);
-  </script>
+        <div class="program-card">
+          <div class="program-icon">
+            <i class="fas fa-tint"></i>
+          </div>
+          <h3>Clean Water Initiative</h3>
+          <p>Building wells and water systems to provide clean, safe drinking water to communities in need.</p>
+          <ul class="program-list">
+            <li><i class="fas fa-check"></i> Borehole construction</li>
+            <li><i class="fas fa-check"></i> Water purification</li>
+            <li><i class="fas fa-check"></i> Sanitation education</li>
+          </ul>
+          <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">
+            <i class="fas fa-female"></i>
+          </div>
+          <h3>Women Empowerment</h3>
+          <p>Supporting women through skills training, leadership programs, and advocacy for gender equality.</p>
+          <ul class="program-list">
+            <li><i class="fas fa-check"></i> Skills acquisition</li>
+            <li><i class="fas fa-check"></i> Leadership training</li>
+            <li><i class="fas fa-check"></i> Support groups</li>
+          </ul>
+          <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">
+            <i class="fas fa-child"></i>
+          </div>
+          <h3>Youth Development</h3>
+          <p>Investing in the next generation through mentorship, sports programs, and digital skills training.</p>
+          <ul class="program-list">
+            <li><i class="fas fa-check"></i> Mentorship programs</li>
+            <li><i class="fas fa-check"></i> Digital literacy</li>
+            <li><i class="fas fa-check"></i> Sports initiatives</li>
+          </ul>
+          <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section class="impact section" id="impact">
+    <div class="impact-overlay"></div>
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag light">Our Impact</span>
+        <h2 class="section-title light">Making a Real Difference</h2>
+        <p class="section-description light">Every number represents a life changed, a community transformed, and hope restored.</p>
+      </div>
+
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="impact-number" data-count="50000">0</div>
+          <div class="impact-label">Lives Impacted</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="impact-number" data-count="120">0</div>
+          <div class="impact-label">Schools Built</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="impact-number" data-count="5000">0</div>
+          <div class="impact-label">Scholarships Awarded</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-hand-holding-water"></i>
+          </div>
+          <div class="impact-number" data-count="300">0</div>
+          <div class="impact-label">Water Wells Built</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-hospital"></i>
+          </div>
+          <div class="impact-number" data-count="45">0</div>
+          <div class="impact-label">Health Centers</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <div class="impact-number" data-count="1500">0</div>
+          <div class="impact-label">Active Volunteers</div>
+        </div>
+      </div>
+
+      <div class="impact-testimonial">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">
+            <i class="fas fa-quote-left"></i>
+          </div>
+          <p class="testimonial-text">"Hope Nigeria Foundation gave me a scholarship that changed my life. Today, I am a doctor serving my community. They didn't just fund my education; they gave me hope and purpose."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Dr. Adebayo">
+            <div class="author-info">
+              <h5>Dr. Chukwuemeka Adebayo</h5>
+              <span>Scholarship Recipient, 2015</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team section" id="team">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Our Team</span>
+        <h2 class="section-title">Meet the People Behind Our Mission</h2>
+        <p class="section-description">Dedicated individuals working tirelessly to create positive change across Nigeria.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-image">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face" alt="Oluwaseun Akinwale">
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Oluwaseun Akinwale</h4>
+            <span class="team-role">Founder & Executive Director</span>
+            <p>Former UNICEF advisor with 20+ years in development work across Africa.</p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-image">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face" alt="Ngozi Okonkwo">
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Ngozi Okonkwo</h4>
+            <span class="team-role">Programs Director</span>
+            <p>Expert in community development with focus on women and children programs.</p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-image">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face" alt="Ibrahim Musa">
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Ibrahim Musa</h4>
+            <span class="team-role">Head of Operations</span>
+            <p>Logistics and operations expert ensuring programs reach every corner of Nigeria.</p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-image">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face" alt="Funke Adeyemi">
+            <div class="team-social">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Funke Adeyemi</h4>
+            <span class="team-role">Finance Director</span>
+            <p>Chartered accountant ensuring transparency and accountability in all finances.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate Section -->
+  <section class="donate section" id="donate">
+    <div class="container">
+      <div class="donate-wrapper">
+        <div class="donate-content">
+          <span class="section-tag">Support Us</span>
+          <h2 class="section-title">Your Donation Makes a Difference</h2>
+          <p>Every contribution, no matter the size, helps us continue our mission to transform lives across Nigeria. Your generosity provides education, healthcare, and hope to those who need it most.</p>
+          
+          <div class="donate-options">
+            <h4>What Your Donation Can Provide:</h4>
+            <div class="donation-impact">
+              <div class="donation-item">
+                <span class="donation-amount">₦5,000</span>
+                <span class="donation-desc">Provides school supplies for one child for a year</span>
+              </div>
+              <div class="donation-item">
+                <span class="donation-amount">₦25,000</span>
+                <span class="donation-desc">Funds a health checkup for 10 community members</span>
+              </div>
+              <div class="donation-item">
+                <span class="donation-amount">₦100,000</span>
+                <span class="donation-desc">Sponsors a student's university education for one semester</span>
+              </div>
+              <div class="donation-item">
+                <span class="donation-amount">₦500,000</span>
+                <span class="donation-desc">Builds a clean water well for an entire community</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="donate-form-wrapper">
+          <div class="donate-form-card">
+            <h3>Make a Donation</h3>
+            <form class="donate-form" id="donateForm">
+              <div class="amount-buttons">
+                <button type="button" class="amount-btn" data-amount="5000">₦5,000</button>
+                <button type="button" class="amount-btn" data-amount="10000">₦10,000</button>
+                <button type="button" class="amount-btn active" data-amount="25000">₦25,000</button>
+                <button type="button" class="amount-btn" data-amount="50000">₦50,000</button>
+                <button type="button" class="amount-btn" data-amount="100000">₦100,000</button>
+                <button type="button" class="amount-btn" data-amount="custom">Custom</button>
+              </div>
+              
+              <div class="form-group custom-amount" style="display: none;">
+                <label for="customAmount">Enter Amount (₦)</label>
+                <input type="number" id="customAmount" placeholder="Enter amount">
+              </div>
+
+              <div class="form-group">
+                <label for="donorName">Full Name</label>
+                <input type="text" id="donorName" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="donorEmail">Email Address</label>
+                <input type="email" id="donorEmail" placeholder="Enter your email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="donorPhone">Phone Number</label>
+                <input type="tel" id="donorPhone" placeholder="+234 xxx xxx xxxx">
+              </div>
+
+              <div class="donation-type">
+                <label class="radio-label">
+                  <input type="radio" name="donationType" value="one-time" checked>
+                  <span class="radio-custom"></span>
+                  One-time Donation
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="donationType" value="monthly">
+                  <span class="radio-custom"></span>
+                  Monthly Donation
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-heart"></i> Donate Now
+              </button>
+
+              <p class="form-note"><i class="fas fa-lock"></i> Your payment is secure and encrypted</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners Section -->
+  <section class="partners section-sm">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Our Partners</span>
+        <h3>Trusted By Organizations Worldwide</h3>
+      </div>
+      <div class="partners-grid">
+        <div class="partner-logo">
+          <i class="fas fa-globe-africa"></i>
+          <span>UN Nigeria</span>
+        </div>
+        <div class="partner-logo">
+          <i class="fas fa-hands-helping"></i>
+          <span>USAID</span>
+        </div>
+        <div class="partner-logo">
+          <i class="fas fa-landmark"></i>
+          <span>World Bank</span>
+        </div>
+        <div class="partner-logo">
+          <i class="fas fa-heart"></i>
+          <span>Gates Foundation</span>
+        </div>
+        <div class="partner-logo">
+          <i class="fas fa-building"></i>
+          <span>Dangote Foundation</span>
+        </div>
+        <div class="partner-logo">
+          <i class="fas fa-university"></i>
+          <span>Ford Foundation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <span class="section-tag">Contact Us</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p>Have questions or want to get involved? We'd love to hear from you. Reach out to us through any of the channels below.</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h5>Head Office</h5>
+                <p>12 Victoria Island, Lagos<br>Nigeria</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h5>Phone</h5>
+                <p>+234 801 234 5678<br>+234 809 876 5432</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h5>Email</h5>
+                <p>info@hopenigeria.org<br>donate@hopenigeria.org</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-text">
+                <h5>Working Hours</h5>
+                <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <h5>Follow Us</h5>
+            <div class="social-icons">
+              <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <h3>Send Us a Message</h3>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Doe" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" required>
+                <option value="">Select a subject</option>
+                <option value="volunteer">Volunteer Opportunities</option>
+                <option value="partnership">Partnership Inquiry</option>
+                <option value="donation">Donation Questions</option>
+                <option value="programs">Program Information</option>
+                <option value="media">Media & Press</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <div class="newsletter-text">
+          <h3>Stay Updated</h3>
+          <p>Subscribe to our newsletter for updates on our programs, success stories, and ways to get involved.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <div class="newsletter-input-wrapper">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#" class="footer-logo">
+            <span class="logo-icon">🌍</span>
+            <span class="logo-text">Hope<span class="logo-highlight">Nigeria</span></span>
+          </a>
+          <p>Hope Nigeria Foundation is a registered non-profit organization dedicated to creating lasting positive change in communities across Nigeria through education, healthcare, and sustainable development.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#programs">Our Programs</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#donate">Donate</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#">Education & Scholarships</a></li>
+            <li><a href="#">Healthcare Access</a></li>
+            <li><a href="#">Economic Empowerment</a></li>
+            <li><a href="#">Clean Water Initiative</a></li>
+            <li><a href="#">Women Empowerment</a></li>
+            <li><a href="#">Youth Development</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> 12 Victoria Island, Lagos, Nigeria</li>
+            <li><i class="fas fa-phone-alt"></i> +234 801 234 5678</li>
+            <li><i class="fas fa-envelope"></i> info@hopenigeria.org</li>
+          </ul>
+          <div class="footer-certifications">
+            <span class="certification"><i class="fas fa-check-circle"></i> CAC Registered</span>
+            <span class="certification"><i class="fas fa-check-circle"></i> Tax Exempt</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Hope Nigeria Foundation. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Financial Reports</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="src/main.js"></script>
 </body>
 
 </html>
